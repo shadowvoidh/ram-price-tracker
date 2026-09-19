@@ -37,7 +37,7 @@ Instale as dependências:
 ```
 pip install requests
 ```
-
+Run o script:
 ```
 python ram_monitor.py
 ```
