@@ -45,7 +45,7 @@ python ram_monitor.py
 ```
 
 
-como é
+---
 
 ## 🌘Author
 
