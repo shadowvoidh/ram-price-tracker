@@ -1,3 +1,5 @@
+**[PT-BR ]** |   **[[ENG 🇺🇸 ]](README.en.md)**
+
 # 🖥️ Hardware Price Tracker (RAM DDR4 & DDR5)
 
 Um script em Python desenvolvido para simular, monitorar e registrar a flutuação de preços de memórias RAM (DDR4 e DDR5) de diferentes capacidades e marcas em e-commerces de tecnologia, salvando o histórico estruturado em um arquivo `.json`.
